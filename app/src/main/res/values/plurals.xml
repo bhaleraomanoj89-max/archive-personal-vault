@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="home_unsorted_waiting">
+        <item quantity="one">%d item waiting</item>
+        <item quantity="other">%d items waiting</item>
+    </plurals>
+
+    <plurals name="home_collections_count">
+        <item quantity="one">%d collection</item>
+        <item quantity="other">%d collections</item>
+    </plurals>
+
+    <plurals name="home_total_items_subtitle">
+        <item quantity="one">%d item · Private &amp; Offline</item>
+        <item quantity="other">%d items · Private &amp; Offline</item>
+    </plurals>
+
+    <plurals name="delete_items_confirm_title">
+        <item quantity="one">Delete %d item?</item>
+        <item quantity="other">Delete %d items?</item>
+    </plurals>
+
+    <plurals name="saved_items_count">
+        <item quantity="one">%d saved item</item>
+        <item quantity="other">%d saved items</item>
+    </plurals>
+
+    <plurals name="items_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <plurals name="tagged_items_count">
+        <item quantity="one">%d tagged item</item>
+        <item quantity="other">%d tagged items</item>
+    </plurals>
+
+    <plurals name="search_match_count">
+        <item quantity="one">%d match</item>
+        <item quantity="other">%d matches</item>
+    </plurals>
+
+    <plurals name="bulk_move_items_title">
+        <item quantity="one">Move %d item</item>
+        <item quantity="other">Move %d items</item>
+    </plurals>
+
+    <plurals name="bulk_tags_for_items_title">
+        <item quantity="one">Tags for %d item</item>
+        <item quantity="other">Tags for %d items</item>
+    </plurals>
+
+    <plurals name="bulk_apply_tags_action">
+        <item quantity="one">Apply %d Tag</item>
+        <item quantity="other">Apply %d Tags</item>
+    </plurals>
+
+    <plurals name="bulk_remove_tags_action">
+        <item quantity="one">Remove %d Tag</item>
+        <item quantity="other">Remove %d Tags</item>
+    </plurals>
+
+    <plurals name="restore_replace_warning_with_count">
+        <item quantity="one">This will permanently replace your current vault (%d saved item) and stored images with this backup.</item>
+        <item quantity="other">This will permanently replace your current vault (%d saved items) and stored images with this backup.</item>
+    </plurals>
+
+    <plurals name="restore_missing_images_note">
+        <item quantity="one">Note: %d referenced image is missing from this archive and will appear as a placeholder.</item>
+        <item quantity="other">Note: %d referenced images are missing from this archive and will appear as placeholders.</item>
+    </plurals>
+</resources>

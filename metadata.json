@@ -1,0 +1,6 @@
+{
+  "name": "Archive",
+  "description": "A minimalist, fully offline personal digital vault for capturing and organizing links, images, and text notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
